@@ -1,0 +1,18 @@
+{
+  "name": "prism-frost",
+  "version": "1.0.0",
+  "description": "棱霜 · 极夜与晨雾。青蓝色光带透过磨砂面板，搭配指针微光和任务运行时的流光描边。",
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "Prism Frost",
+      "displayNameZh": "棱霜",
+      "category": "themes",
+      "permissions": [],
+      "icon": "pro.mira/assets/prism.png",
+      "contributes": {
+        "themes": ["pro.mira/themes/polar.json", "pro.mira/themes/dawn.json"]
+      }
+    }
+  }
+}
