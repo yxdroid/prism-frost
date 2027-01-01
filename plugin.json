@@ -1,6 +1,6 @@
 {
   "name": "prism-frost",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "棱霜 · 极夜与晨雾。青蓝色光带透过磨砂面板，搭配指针微光和任务运行时的流光描边。",
   "extensions": {
     "pro.mira": {
@@ -10,6 +10,19 @@
       "category": "themes",
       "permissions": [],
       "icon": "pro.mira/assets/prism.png",
+      "cover": "pro.mira/assets/polar-preview.png",
+      "screenshots": [
+        {
+          "src": "pro.mira/assets/polar-preview.png",
+          "caption": "Polar Night · Dark theme preview",
+          "captionZh": "极夜 · 深色主题模拟预览"
+        },
+        {
+          "src": "pro.mira/assets/dawn-preview.png",
+          "caption": "Dawn Mist · Light theme preview",
+          "captionZh": "晨雾 · 浅色主题模拟预览"
+        }
+      ],
       "contributes": {
         "themes": ["pro.mira/themes/polar.json", "pro.mira/themes/dawn.json"]
       }
